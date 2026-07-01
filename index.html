@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluciones Tecnológicas | Automatización y Sistemas para Negocios</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B0F19',
+                            card: '#161F30',
+                            accent: '#10B981', 
+                            accentHover: '#059669'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-brand-dark text-gray-100 font-sans antialiased overflow-x-hidden">
+
+    <header class="sticky top-0 z-50 bg-brand-dark/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="text-xl font-bold tracking-tight text-white flex items-center gap-2">
+                <span class="text-brand-accent">&lt;/&gt;</span> Tech<span class="text-brand-accent">Soluciones</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#servicios" class="text-gray-400 hover:text-brand-accent transition-colors">Servicios</a>
+                <a href="#portafolio" class="text-gray-400 hover:text-brand-accent transition-colors">Casos de Éxito</a>
+                <a href="#contacto" class="text-gray-400 hover:text-brand-accent transition-colors">Contacto</a>
+            </nav>
+            <div>
+                <a href="#contacto" class="bg-brand-accent hover:bg-brand-accentHover text-brand-dark font-semibold px-4 py-2 rounded-lg text-sm transition-all shadow-lg shadow-brand-accent/20">
+                    Cotizar Proyecto
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative min-h-[85vh] flex items-center justify-center py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-accent/10 rounded-full blur-[120px] pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10" data-aos="fade-up" data-aos-duration="1000">
+            <span class="inline-flex items-center gap-1.5 py-1.5 px-3 rounded-full text-xs font-medium bg-brand-accent/10 text-brand-accent mb-6 border border-brand-accent/20">
+                <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span> Disponibilidad inmediata para negocios locales
+            </span>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                Digitalizo tu negocio. <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-emerald-400">
+                    Automatizo tus ventas.
+                </span>
+            </h1>
+            <p class="mt-6 text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto font-normal">
+                Desarrollo sistemas a medida, chatbots y automatizaciones que trabajan 24/7 para tu negocio. Deja de perder clientes por procesos lentos.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="https://wa.me/TU_NUMERO" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-accent hover:bg-brand-accentHover text-brand-dark font-bold px-8 py-4 rounded-xl text-base transition-all shadow-xl shadow-brand-accent/25 hover:scale-[1.02]">
+                    <i data-lucide="message-square"></i> Agendar Auditoría Gratuita
+                </a>
+                <a href="#portafolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-transparent hover:bg-gray-800 text-white font-medium px-8 py-4 rounded-xl text-base border border-gray-700 transition-all">
+                    Ver Demostraciones
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-gray-900 max-w-6xl mx-auto">
+
+    <section id="servicios" class="py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">¿Cómo te ayudo a ganar más dinero?</h2>
+            <p class="mt-4 text-gray-400">No te vendo código, te vendo infraestructura digital que optimiza tu tiempo y multiplica tus ingresos.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-brand-card p-8 rounded-2xl border border-gray-800 shadow-xl hover:border-gray-700 transition-all duration-300 hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="100">
+                <div class="w-12 h-12 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent mb-6 group-hover:bg-brand-accent group-hover:text-brand-dark transition-all duration-300">
+                    <i data-lucide="bot"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Sistemas de Reservas</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Ideal para barberías, salones o clínicas. Tus clientes reservan solos desde su celular. Reduce ausencias con recordatorios automáticos.
+                </p>
+                <span class="text-brand-accent text-xs font-semibold tracking-wider uppercase block">Agenda llena con 0 esfuerzo manual.</span>
+            </div>
+
+            <div class="bg-brand-card p-8 rounded-2xl border border-gray-800 shadow-xl hover:border-gray-700 transition-all duration-300 hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-12 h-12 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent mb-6 group-hover:bg-brand-accent group-hover:text-brand-dark transition-all duration-300">
+                    <i data-lucide="zap"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Bots de WhatsApp</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Un asistente virtual que responde al instante, califica al cliente, muestra tu catálogo y toma pedidos las 24 horas del día.
+                </p>
+                <span class="text-brand-accent text-xs font-semibold tracking-wider uppercase block">Clientes atendidos en 5 segundos.</span>
+            </div>
+
+            <div class="bg-brand-card p-8 rounded-2xl border border-gray-800 shadow-xl hover:border-gray-700 transition-all duration-300 hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="300">
+                <div class="w-12 h-12 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent mb-6 group-hover:bg-brand-accent group-hover:text-brand-dark transition-all duration-300">
+                    <i data-lucide="bar-chart-3"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Sistemas de Control</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Plataformas web internas para controlar tu stock, registrar ventas diarias y gestionar tus clientes sin depender de Excel confuso.
+                </p>
+                <span class="text-brand-accent text-xs font-semibold tracking-wider uppercase block">Decisiones basadas en datos y control absoluto.</span>
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-gray-900 max-w-6xl mx-auto">
+
+    <section id="portafolio" class="py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Soluciones listas para facturar</h2>
+            <p class="mt-4 text-gray-400">Productos reales, funcionales e interactivos.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-brand-card rounded-2xl overflow-hidden border border-gray-800 shadow-lg hover:shadow-xl hover:shadow-brand-accent/5 transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between" data-aos="zoom-in" data-aos-delay="100">
+                <div class="p-6">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-brand-accent bg-brand-accent/10 py-1 px-2.5 rounded">Sistema Web</span>
+                    <h3 class="text-xl font-bold text-white mt-4 mb-2">Plataforma de Reservas Premium</h3>
+                    <p class="text-gray-400 text-sm mb-4">Despliegue interactivo con pasarela de pagos simulada, selección de personal y panel administrativo para el dueño.</p>
+                </div>
+                <div class="p-6 pt-0 mt-auto border-t border-gray-800/50 bg-gray-900/20 grid grid-cols-2 gap-3">
+                    <a href="URL_DE_TU_DEMO_1" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-brand-accent hover:bg-brand-accentHover text-brand-dark font-bold py-2.5 px-3 rounded-lg text-xs transition-colors">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Demo en Vivo
+                    </a>
+                    <a href="URL_DE_TU_GITHUB_1" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-transparent hover:bg-gray-800 text-gray-300 font-medium py-2.5 px-3 rounded-lg text-xs border border-gray-700 transition-colors">
+                        <i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-brand-card rounded-2xl overflow-hidden border border-gray-800 shadow-lg hover:shadow-xl hover:shadow-brand-accent/5 transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between" data-aos="zoom-in" data-aos-delay="200">
+                <div class="p-6">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-brand-accent bg-brand-accent/10 py-1 px-2.5 rounded">Automatización</span>
+                    <h3 class="text-xl font-bold text-white mt-4 mb-2">CRM con Bot de WhatsApp</h3>
+                    <p class="text-gray-400 text-sm mb-4">Simulación de flujo que recibe leads por WhatsApp y los registra automáticamente en una base de datos centralizada.</p>
+                </div>
+                <div class="p-6 pt-0 mt-auto border-t border-gray-800/50 bg-gray-900/20 grid grid-cols-2 gap-3">
+                    <a href="URL_DE_TU_DEMO_2" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-brand-accent hover:bg-brand-accentHover text-brand-dark font-bold py-2.5 px-3 rounded-lg text-xs transition-colors">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Demo en Vivo
+                    </a>
+                    <a href="URL_DE_TU_GITHUB_2" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-transparent hover:bg-gray-800 text-gray-300 font-medium py-2.5 px-3 rounded-lg text-xs border border-gray-700 transition-colors">
+                        <i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-brand-card rounded-2xl overflow-hidden border border-gray-800 shadow-lg hover:shadow-xl hover:shadow-brand-accent/5 transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between" data-aos="zoom-in" data-aos-delay="300">
+                <div class="p-6">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-brand-accent bg-brand-accent/10 py-1 px-2.5 rounded">Full-Stack App</span>
+                    <h3 class="text-xl font-bold text-white mt-4 mb-2">Sistema de Inventario Local</h3>
+                    <p class="text-gray-400 text-sm mb-4">Aplicación para comercios. Control de stock en tiempo real y alertas automáticas cuando los productos se están agotando.</p>
+                </div>
+                <div class="p-6 pt-0 mt-auto border-t border-gray-800/50 bg-gray-900/20 grid grid-cols-2 gap-3">
+                    <a href="URL_DE_TU_DEMO_3" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-brand-accent hover:bg-brand-accentHover text-brand-dark font-bold py-2.5 px-3 rounded-lg text-xs transition-colors">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Demo en Vivo
+                    </a>
+                    <a href="URL_DE_TU_GITHUB_3" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-transparent hover:bg-gray-800 text-gray-300 font-medium py-2.5 px-3 rounded-lg text-xs border border-gray-700 transition-colors">
+                        <i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+        <div class="bg-gradient-to-b from-brand-card to-brand-dark p-8 sm:p-12 rounded-3xl border border-gray-800 shadow-2xl relative overflow-hidden">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">¿Listo para escalar tu facturación?</h2>
+            <p class="text-gray-400 max-w-xl mx-auto mb-8">Hablemos por WhatsApp. Cuéntame los problemas actuales de tu negocio y te diseñaré una propuesta a medida.</p>
+            <a href="https://wa.me/51934523948" target="_blank" class="inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20ba5a] text-black font-extrabold px-8 py-4 rounded-xl text-lg transition-all shadow-xl hover:scale-[1.02]">
+                <i data-lucide="phone" class="fill-black"></i> Contactar por WhatsApp Directo
+            </a>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializar Iconos
+        lucide.createIcons();
+
+        // Inicializar las animaciones al desplazar (Scroll)
+        AOS.init({
+            once: true, // La animación ocurre solo una vez al bajar
+            mirror: false
+        });
+    </script>
+</body>
+</html>
